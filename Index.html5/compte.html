@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        section{
+            width: 50%;
+            color: white;
+            border: 1px solid;
+            margin-left: 25%;
+            border-radius: 5px;
+            box-shadow: 0px 8px 20px rgb(106,106 , 106);
+        }
+
+        h4{
+            background-color: rgb(197,196, 196);
+            text-align: center;
+            padding: 10px;
+        }
+
+        ul{
+            color: red;
+            
+        }
+
+        form{
+            color: black;
+            border: 1px solid;
+            border-radius: 2px;
+            margin-left: 5px;
+            margin-right: 5px;
+        }
+
+        div{
+            padding: 5px;
+        }
+
+        body{
+            font-family: Arial,sans-serif;
+            background: #f2f2f2;
+        }
+
+        li{
+            text-align: center;
+        }
+
+        .btn{
+            background-color: rgb(220, 220, 220);
+            margin: 5px;
+
+        }
+
+        .btm{
+          background-color: rgb(113, 206, 230);
+          margin: 5px;
+        }
+
+        .b1{
+            background-color: rgb(20, 186, 106);
+            margin: 5px;
+        }
+        .b2{
+            background-color: red;
+            margin: 5px;
+             
+        }
+        .VotreI{
+            background-color: rgb(220, 220, 220);
+            margin: 5px;
+        }
+
+        .NomF{
+            background-color:  rgb(95, 130, 138);
+            margin: 5px;
+        }
+
+        .prenom{
+            background-color:rgb(220, 220, 220) ;
+            margin: 5px;
+        }
+        .Mpasse{
+            background-color:  rgb(95, 130, 138);
+            margin: 5px;
+        }
+
+        .Mail{
+            background-color:  rgb(95, 130, 138);
+            margin: 5px;
+        }
+
+        .Ctch{
+            margin-left: 51%;
+        }
+        
+        .E-mail{
+            margin-left: 49%; 
+        }
+
+        .CMP{
+            margin-left: 30%;
+        }
+
+        .NM{
+            margin-left: 54%;
+        }
+
+        .Prm{
+            margin-left: 51%;
+        }
+
+        .MP{
+            margin-left: 46%;      
+        }
+
+        .D1{
+            margin-left: 42%;
+            padding: 10px;
+            box-shadow: 0px 5px 15px rgba(0, 0 , 0 , 0.25);
+           
+        }
+    </style>
+    
+</head>
+<body>
+     <h4>Création de votre compte d'acces</h4>
+    <ul>
+        <li><b>Tous les champs sont obligatoires </b></li>
+        <li><b>Le mot de passe doit contenir 8 caractere minimum avec un mélange de chiffres et de lettres.</b></li>
+    </ul>
+    <section>
+        <form >
+            <label for="identifiant: ">Type d'identifiant:</label>
+             <select >
+                <option>Sélectionnez le type d'idebtifiant</option>
+                <option>Numero de Carte d'étudiant</option>
+                <option>Numéro de Table </option>
+                <option>CIN/Passeport</option>
+                <option>INE</option>
+            </select>
+            <div class="VotreI">
+                <label for="votre identifiant:">Votre identifiant:</label>
+                <input  name="Votre identifiant" placeholder="Votre identifiant">
+            </div>
+            <div class="NomF">
+                <label for="Nom:">Nom:</label>
+                <input class="NM" name="Nom de famille" placeholder="Nom de famille">
+            </div>
+            <div class="prenom">
+                <label for="Prénom:">Prénom:</label>
+                <input class="Prm" type="text" name="Prénom" placeholder="Prénoms">
+            </div>
+            <div class="Mpasse">
+                <label for="Mot de passe:">Mot de passe:</label>
+                <input class="MP" type="text" name="Mot de passe" placeholder="Créer un mot de passe pour la Connexion">
+            </div>
+            <div>
+                <label for="Confirmation du mot de passe:">Confirmation du mot de passe:</label>
+                <input class="CMP" type="text" name="confirmer votre mot de passe" placeholder="confirmer votre mot de passe">
+            </div>
+            <div class="Mail">
+                <label for="E-mail Personnel"><E-mail> Personnel:</E-mail></label>
+                <input class="E-mail" type="text" name="E-mail Personnel" placeholder="email Personnel">
+            </div>
+            <div class="btn">
+                <label for="Captcha:">Captcha:</label>
+                <input class="Ctch" type="text" name="Saisissez les caractères ci-dessous" placeholder="Saisissez les caractères ci-dessous">
+            </div>
+            <div >
+                <button class="btm">Régénérer</button>
+            </div>
+            <div class="D1">
+                <button class="b1">valider</button>
+                <button class="b2">Annuler</button>
+            </div>
+            
+        </form>
+    </section>
+</body>
+</html>
